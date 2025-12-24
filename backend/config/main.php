@@ -43,16 +43,16 @@ return [
             'rules' => [
             ],
         ],
-        'as access' => [
-            'class' => yii\filters\AccessControl::class,
-            'rules' => [
-                [
-                    'allow' => true,
-                    'roles' => ['@'],
-                ],
+    ],
+    'as access' => [
+        'class' => yii\filters\AccessControl::class,
+        'rules' => [
+            [
+                'allow' => true,
+                'roles' => ['@'],
             ],
-            'except' => ['site/login', 'site/error'],
         ],
+        'except' => ['site/login', 'site/error'],
     ],
     'params' => $params,
 ];
